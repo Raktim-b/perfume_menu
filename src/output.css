@@ -322,21 +322,6 @@
       background-color: color-mix(in oklab, var(--color-black) 30%, transparent);
     }
   }
-  .bg-\[url\(\'\/Assets\/Card-background\.png\'\)\] {
-    background-image: url('/Assets/Card-background.png');
-  }
-  .bg-\[url\(\'\/Assets\/background2\.png\'\)\] {
-    background-image: url('/Assets/background2.png');
-  }
-  .bg-cover {
-    background-size: cover;
-  }
-  .bg-center {
-    background-position: center;
-  }
-  .bg-no-repeat {
-    background-repeat: no-repeat;
-  }
   .object-contain {
     object-fit: contain;
   }
@@ -681,6 +666,12 @@
   }
 }
 @import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+body {
+  background: url(../Assets/background2.png) no-repeat center/cover;
+}
+.card {
+  background: url(../Assets/Card-background.png) no-repeat center/cover;
+}
 @media screen and (max-width: 380px) {
   .card .col40, .card .col60 {
     width: 100%;

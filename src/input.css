@@ -1,12 +1,18 @@
 @import "tailwindcss";
 @import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
 
+body {
+  background: url(../Assets/background2.png) no-repeat center/cover;
+}
+.card {
+  background: url(../Assets/Card-background.png) no-repeat center/cover;
+}
 @media screen and (max-width: 380px) {
   .card .col40,
   .card .col60 {
     width: 100%;
   }
-  .bottle-img{
+  .bottle-img {
     margin: 0 auto 10px;
   }
 }
