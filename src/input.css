@@ -7,6 +7,14 @@ body {
 .card {
   background: url(../Assets/Card-background.png) no-repeat center/cover;
 }
+@media screen and (max-width: 420px) {
+  .perfume-list{
+    font-size: 12px;
+  }
+  .list-hdr{
+    font-size: 14px;
+  }
+}
 @media screen and (max-width: 380px) {
   .card .col40,
   .card .col60 {
