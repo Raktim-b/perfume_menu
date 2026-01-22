@@ -14,6 +14,18 @@ body {
   .list-hdr{
     font-size: 14px;
   }
+  .hdr-wrpr{
+    flex-direction: column;
+    align-items: start;
+    padding-bottom: 120px;
+  }
+  .logo{
+    top: 50%;
+  }
+  .qr{
+    margin-top: -90px;
+    max-width: 96px;
+  }
 }
 @media screen and (max-width: 380px) {
   .card .col40,

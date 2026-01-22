@@ -8,36 +8,59 @@
 </head>
 
 <body class="min-h-screen">
-  <header class="py-4 sm:py-5 text-center">
+  <header class=" text-center ">
     <div class="container max-w-[600px] mx-auto w-full px-4">
-      <div class="logo max-w-25 mx-auto">
-        <a href="" class="w-full h-full"><img src="./Assets/Logo.png" alt="" class="w-full h-full object-cover" /></a>
+
+
+      <div class="hdr-wrpr relative  px-3 py-5 sm:px-5 flex items-center rounded-2xl border border-[#E6C27A] bg-black/30">
+
+        <!-- LEFT : CONTACT -->
+        <div class="contact text-left">
+          <div class="text-[#E6C27A] text-[12px] sm:text-sm">
+            Phn. No-
+            <a href="" class="block">+91 89108 06300</a>
+          </div>
+          <div class="text-[#E6C27A] text-[12px] sm:text-sm mt-2">
+            Email-
+            <a href="" class="block">roysidharth1996@gmail.com</a>
+          </div>
+        </div>
+
+        <!-- CENTER : LOGO  -->
+        <div class="logo absolute left-1/2 -translate-x-1/2 max-w-24">
+          <a href="">
+            <img src="./Assets/Logo.png" alt="" class="w-full object-contain" />
+          </a>
+        </div>
+
+        <!-- RIGHT : QR -->
+        <div class="qr ml-auto max-w-28">
+          <img src="./Assets/QR-code.jpeg" alt="" class="w-full object-contain">
+        </div>
+
       </div>
-      <!-- <p class="text-[#E6C27A] mt-1">
-        Smell Good
-        <span
-          class="relative pl-4 before:content-[''] before:absolute before:left-1 before:top-1/2 before:-translate-y-1/3 before:w-1.5 before:h-1.5 before:rounded-full before:bg-[#D4AF37]"
-        >
-          Feel Good
-        </span>
-      </p> -->
-      <p
-        class="relative mt-1 inline-block text-[#E6C27A] text-sm mt-2 font-['Cinzel'] tracking-wide uppercase before:absolute before:left-[-46px] before:top-1/2 before:h-0.5 before:w-9 before:bg-[#D4AF37] before:shadow-[0_0_6px_rgba(212,175,55,0.6)] before:rounded-2xl before:-translate-y-1/2 after:absolute after:right-[-46px] after:top-1/2 after:h-0.5 after:rounded-2xl after:w-9 after:bg-[#D4AF37] after:shadow-[0_0_6px_rgba(212,175,55,0.6)] after:-translate-y-1/2">
-        Menu
-      </p>
+
     </div>
   </header>
+
   <section>
+
     <div class="container max-w-[600px] mx-auto w-full px-4">
-      <div class="card rounded-2xl border-2 border-[#442a1d] px-4 sm:px-8 py-5">
+      <div
+        class="text-center w-20 mx-auto relative z-10 -mt-4 mb-2 before:absolute before:inset-0 before:-z-10 before:bg-[#0b0705] before:rounded-sm">
+        <p class="relative text-center  inline-block text-[#E6C27A] font-['Cinzel'] tracking-wide uppercase ">
+          Menu
+        </p>
+      </div>
+      <div class="card rounded-2xl border-2 border-[#442a1d] py-4 px-10">
         <div class="flex flex-wrap mx-[-15px] items-center">
           <!-- LEFT : Bottle -->
           <div class="w-[40%] px-[15px] col40">
-            <div class="bottle-img max-w-50">
+            <div class="bottle-img max-w-35">
               <img src="./Assets/Bottle.png" alt="" class="w-full h-full object-contain" />
             </div>
           </div>
-
+          <!-- Content -->
           <div class="w-[60%] px-[15px] col60">
             <div class="text-[#6B4A2D] max-w-70 ml-auto">
               <span
@@ -45,7 +68,7 @@
                 Any Fragrance
               </span>
 
-              <ul class="font-['Playfair Display'] mt-1 sm:mt-2">
+              <ul class="font-['Playfair Display'] ">
                 <li class="tracking-wide font-medium text-sm sm:text-[16px]">
                   30ml Perfume
                   <span class="text-[16px] sm:text-xl ml-0.5">₹350/-</span>
@@ -57,9 +80,9 @@
               </ul>
 
               <!-- Divider -->
-              <div class="w-40 sm:w-60 h-px bg-[#C9A45C]/80 my-2 sm:my-3"></div>
+              <div class="w-40 sm:w-60 h-px bg-[#C9A45C]/80 my-2"></div>
 
-              <!-- Value points -->
+              <!-- Features -->
               <ul class="space-y-1 text-sm">
                 <li class="text-sm sm:text-[16px]">
                   • Long lasting fragrance
@@ -75,147 +98,151 @@
       </div>
     </div>
   </section>
-  <section class="pt-7 pb-4">
+  <section class="pt-6 pb-4">
     <div class="container max-w-[600px] mx-auto w-full px-4">
-      <div class="w-full rounded-2xl border border-[#E6C27A] bg-black/30 backdrop-blur-sm py-5 px-3 sm:px-4">
+      <div class="w-full rounded-2xl border border-[#E6C27A] bg-black/30 backdrop-blur-sm py-4 px-3 sm:py-5 sm:px-5">
         <h3
-          class="relative z-10 mx-auto w-fit px-6 text-[#E6C27A] text-center font-['Cinzel'] tracking-widest uppercase -mt-8 mb-6 before:absolute before:inset-0 before:-z-10 before:bg-[#0b0705] before:rounded-sm">
+          class="relative z-10 mx-auto w-fit px-6 text-[#E6C27A] text-center font-['Cinzel'] tracking-widest uppercase -mt-8 mb-5 before:absolute before:inset-0 before:-z-10 before:bg-[#0b0705] before:rounded-sm">
           Poeme perfumery
         </h3>
 
         <ul class="perfume-list space-y-3 text-[#E6C27A] text-sm sm:text-[16px]">
           <!-- Header -->
-          <li class="list-hdr grid grid-cols-3 font-bold mb-5 tracking-wider text-[15px] sm:text-lg">
+          <li class="list-hdr grid grid-cols-3 font-bold mb-4 tracking-wider text-[15px] sm:text-lg">
+            <span>No.</span>
             <span>Perfume Names</span>
-            <span class="text-center">Category</span>
-            <span class="text-right">Inspired By</span>
+            <span class="text-right">Category</span>
           </li>
 
+          <!-- WOMEN -->
           <li class="grid grid-cols-3">
+            <span>1.</span>
             <span class="font-semibold">Violent</span>
-            <span class="opacity-70 text-center">Women</span>
-            <span class="opacity-70 text-right">Vanilla</span>
+            <span class="opacity-70 text-right">Women</span>
           </li>
 
           <li class="grid grid-cols-3">
-            <span class="font-semibold">Whisky</span>
-            <span class="opacity-70 text-center">Men</span>
-            <span class="opacity-70 text-right">Whisky Smoke</span>
-          </li>
-
-          <li class="grid grid-cols-3">
-            <span class="font-semibold">Royal</span>
-            <span class="opacity-70 text-center">Unisex</span>
-            <span class="opacity-70 text-right">Original</span>
-          </li>
-
-          <li class="grid grid-cols-3">
+            <span>2.</span>
             <span class="font-semibold">Jui</span>
-            <span class="opacity-70 text-center">Women</span>
-            <span class="opacity-70 text-right">Jui Flower</span>
+            <span class="opacity-70 text-right">Women</span>
           </li>
 
           <li class="grid grid-cols-3">
-            <span class="font-semibold">Gold</span>
-            <span class="opacity-70 text-center">Men</span>
-            <span class="opacity-70 text-right">Original</span>
-          </li>
-
-          <li class="grid grid-cols-3">
-            <span class="font-semibold">Coco</span>
-            <span class="opacity-70 text-center">Unisex</span>
-            <span class="opacity-70 text-right">Dark Chocolate</span>
-          </li>
-
-          <li class="grid grid-cols-3">
+            <span>3.</span>
             <span class="font-semibold">7 PM</span>
-            <span class="opacity-70 text-center">Women</span>
-            <span class="opacity-70 text-right">CR7</span>
+            <span class="opacity-70 text-right">Women</span>
           </li>
 
           <li class="grid grid-cols-3">
-            <span class="font-semibold">King</span>
-            <span class="opacity-70 text-center">Men</span>
-            <span class="opacity-70 text-right">Diptyq Tamdao</span>
-          </li>
-
-          <li class="grid grid-cols-3">
-            <span class="font-semibold">Espresso</span>
-            <span class="opacity-70 text-center">Unisex</span>
-            <span class="opacity-70 text-right">Coffee</span>
-          </li>
-
-          <li class="grid grid-cols-3">
+            <span>4.</span>
             <span class="font-semibold">Sweet Heart</span>
-            <span class="opacity-70 text-center">Women</span>
-            <span class="opacity-70 text-right">Gucci Flora</span>
+            <span class="opacity-70 text-right">Women</span>
           </li>
 
           <li class="grid grid-cols-3">
-            <span class="font-semibold">Forest</span>
-            <span class="opacity-70 text-center">Men</span>
-            <span class="opacity-70 text-right">Dunhill Icon</span>
-          </li>
-
-          <li class="grid grid-cols-3">
-            <span class="font-semibold">Watermelon</span>
-            <span class="opacity-70 text-center">Unisex</span>
-            <span class="opacity-70 text-right">Watermelon</span>
-          </li>
-
-          <li class="grid grid-cols-3">
+            <span>5.</span>
             <span class="font-semibold">Dunhill Red</span>
-            <span class="opacity-70 text-center">Women</span>
-            <span class="opacity-70 text-right">Dunhill Red</span>
+            <span class="opacity-70 text-right">Women</span>
           </li>
 
           <li class="grid grid-cols-3">
-            <span class="font-semibold">Sandalwood</span>
-            <span class="opacity-70 text-center">Unisex</span>
-            <span class="opacity-70 text-right">Balaji Sandal</span>
-          </li>
-
-          <li class="grid grid-cols-3">
+            <span>6.</span>
             <span class="font-semibold">Good Girl</span>
-            <span class="opacity-70 text-center">Women</span>
-            <span class="opacity-70 text-right">Good Girl</span>
+            <span class="opacity-70 text-right">Women</span>
           </li>
 
           <li class="grid grid-cols-3">
+            <span>7.</span>
             <span class="font-semibold">French Flower</span>
-            <span class="opacity-70 text-center">Women</span>
-            <span class="opacity-70 text-right">Lavender Base</span>
+            <span class="opacity-70 text-right">Women</span>
           </li>
 
           <li class="grid grid-cols-3">
+            <span>8.</span>
             <span class="font-semibold">Siuli</span>
-            <span class="opacity-70 text-center">Women</span>
-            <span class="opacity-70 text-right">Siuli Flower</span>
+            <span class="opacity-70 text-right">Women</span>
           </li>
 
           <li class="grid grid-cols-3">
+            <span>9.</span>
             <span class="font-semibold">Rajnigandha</span>
-            <span class="opacity-70 text-center">Women</span>
-            <span class="opacity-70 text-right">Rajnigandha Flower</span>
+            <span class="opacity-70 text-right">Women</span>
           </li>
 
           <li class="grid grid-cols-3">
-            <span class="font-semibold">Kesar</span>
-            <span class="opacity-70 text-center">Unisex</span>
-            <span class="opacity-70 text-right">Kesar</span>
-          </li>
-
-          <li class="grid grid-cols-3">
+            <span>10.</span>
             <span class="font-semibold">Gulab</span>
-            <span class="opacity-70 text-center">Women</span>
-            <span class="opacity-70 text-right">Fushi Gulab</span>
+            <span class="opacity-70 text-right">Women</span>
+          </li>
+
+          <!-- MEN -->
+          <li class="grid grid-cols-3">
+            <span>11.</span>
+            <span class="font-semibold">Whisky</span>
+            <span class="opacity-70 text-right">Men</span>
+          </li>
+
+          <li class="grid grid-cols-3">
+            <span>12.</span>
+            <span class="font-semibold">Gold</span>
+            <span class="opacity-70 text-right">Men</span>
+          </li>
+
+          <li class="grid grid-cols-3">
+            <span>13.</span>
+            <span class="font-semibold">King</span>
+            <span class="opacity-70 text-right">Men</span>
+          </li>
+
+          <li class="grid grid-cols-3">
+            <span>14.</span>
+            <span class="font-semibold">Forest</span>
+            <span class="opacity-70 text-right">Men</span>
+          </li>
+
+          <!-- UNISEX -->
+          <li class="grid grid-cols-3">
+            <span>15.</span>
+            <span class="font-semibold">Royal</span>
+            <span class="opacity-70 text-right">Unisex</span>
+          </li>
+
+          <li class="grid grid-cols-3">
+            <span>16.</span>
+            <span class="font-semibold">Coco</span>
+            <span class="opacity-70 text-right">Unisex</span>
+          </li>
+
+          <li class="grid grid-cols-3">
+            <span>17.</span>
+            <span class="font-semibold">Espresso</span>
+            <span class="opacity-70 text-right">Unisex</span>
+          </li>
+
+          <li class="grid grid-cols-3">
+            <span>18.</span>
+            <span class="font-semibold">Watermelon</span>
+            <span class="opacity-70 text-right">Unisex</span>
+          </li>
+
+          <li class="grid grid-cols-3">
+            <span>19.</span>
+            <span class="font-semibold">Sandalwood</span>
+            <span class="opacity-70 text-right">Unisex</span>
+          </li>
+
+          <li class="grid grid-cols-3">
+            <span>20.</span>
+            <span class="font-semibold">Kesar</span>
+            <span class="opacity-70 text-right">Unisex</span>
+          </li>
+          <li class="grid grid-cols-3">
+            <span>21.</span>
+            <span class="font-semibold">Aqua</span>
+            <span class="opacity-70 text-right">Unisex</span>
           </li>
         </ul>
-      </div>
-      <div class="gap-2 my-3 text-center! text-[#E6C27A] text-xs tracking-[0.25em] font-semibold">
-        SMELL GOOD
-        <span class="opacity-60">·</span>
-        FEEL GOOD
+
       </div>
     </div>
   </section>
