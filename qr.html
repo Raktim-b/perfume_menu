@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Output Css -->
+    <link href="./src/output.css" rel="stylesheet" />
+  </head>
+  <body class="qr-page">
+    <div
+      class="wrpr py-12 flex flex-col gap-10 min-h-screen items-center justify-center"
+    >
+      <div class="logo max-w-40">
+        <a href="">
+          <img
+            src="./Assets/Logo.png"
+            alt=""
+            class="w-full h-full object-contain"
+          />
+        </a>
+      </div>
+      <div
+        class="qr-wrpr bg-white rounded-2xl p-8 shadow-[0_12px_40px_rgba(0,0,0,0.20)]"
+      >
+        <div id="qrcode"></div>
+      </div>
+      <p class="text-3xl font-medium">Scan to Explore Our Perfumes</p>
+    </div>
+    <!-- Qr js -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+    <!-- Custom Js -->
+    <script src="./script/qr.js"></script>
+  </body>
+</html>
