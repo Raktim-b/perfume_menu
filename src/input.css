@@ -4,25 +4,112 @@
 body {
   background: url(../Assets/background2.png) no-repeat center/cover;
 }
+
+/* Loader */
+.loader-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  z-index: 99999;
+  overflow: hidden;
+}
+
+/* Curtains */
+.loader-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #000;
+  transform: translateY(0);
+  transition: transform 1.1s cubic-bezier(0.77, 0, 0.175, 1);
+  z-index: 1;
+}
+
+/* Content stays above curtains */
+.loader-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  z-index: 2;
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+
+/* Curtain animation trigger */
+.loader-overlay.curtain-up::before {
+  transform: translateY(-100%);
+}
+
+.loader-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Hide loader content with curtain */
+.loader-overlay.curtain-up .loader-content {
+  opacity: 0;
+  transform: translateY(-90px) scale(0.4);
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+
+.loader-logo-img {
+  width: 200px;
+  opacity: 0;
+  transform: translateY(-1000px);
+  animation: logoSlideIn 1.2s ease forwards;
+}
+
+.loader-text {
+  opacity: 0;
+  transform: translateY(1000px);
+  animation: textSlideIn 1.2s ease forwards;
+  animation-delay: 0.6s;
+}
+@keyframes logoSlideIn {
+  to {
+    opacity: 1;
+    transform: translateY(-30px);
+  }
+}
+@keyframes textSlideIn {
+  to {
+    opacity: 1;
+    transform: translateY(-10px);
+  }
+}
+.hidden {
+  display: none;
+}
 .card {
   background: url(../Assets/Card-background.png) no-repeat center/cover;
 }
+
 @media screen and (max-width: 420px) {
-  .perfume-list{
+  .perfume-list {
     font-size: 14px;
   }
-  .list-hdr{
+  .list-hdr {
     font-size: 14px;
   }
-  .hdr-wrpr{
+  .hdr-wrpr {
     flex-direction: column;
     align-items: start;
     padding-bottom: 120px;
   }
-  .logo{
+  .logo {
     top: 50%;
   }
-  .qr{
+  .qr {
     margin-top: -90px;
     max-width: 96px;
   }
@@ -36,8 +123,8 @@ body {
     margin: 0 auto 10px;
   }
 }
-@media screen and (max-width: 350px){
-.list-hdr{
-  font-size: 13px;
-}
+@media screen and (max-width: 350px) {
+  .list-hdr {
+    font-size: 13px;
+  }
 }
