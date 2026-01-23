@@ -9,7 +9,7 @@ body {
 }
 @media screen and (max-width: 420px) {
   .perfume-list{
-    font-size: 12px;
+    font-size: 14px;
   }
   .list-hdr{
     font-size: 14px;
@@ -35,4 +35,9 @@ body {
   .bottle-img {
     margin: 0 auto 10px;
   }
+}
+@media screen and (max-width: 350px){
+.list-hdr{
+  font-size: 13px;
+}
 }
