@@ -684,6 +684,11 @@ body {
 .card {
   background: url(../Assets/Card-background.png) no-repeat center/cover;
 }
+@media screen and (max-width: 500px) {
+  .loader-logo-img {
+    width: 140px;
+  }
+}
 @media screen and (max-width: 420px) {
   .perfume-list {
     font-size: 14px;
